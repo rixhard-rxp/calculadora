@@ -1,0 +1,25 @@
+.calculadora-wrapper {
+  max-width: 320px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 15px;
+  box-shadow: 3px 3px 10px rgba(0,0,0,0.1), inset 6px 6px 6px #0b72e0;
+  background-color: #58a0ed;
+}
+
+.teclado {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.alerta-error {
+  color: #721c24;
+  background-color: #f8d7da;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  text-align: center;
+}

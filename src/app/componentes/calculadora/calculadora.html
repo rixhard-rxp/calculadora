@@ -1,0 +1,30 @@
+<div class="calculadora-wrapper">
+
+    <div *ngIf="mensajeError" class="alerta-error">
+        {{ mensajeError }}
+    </div>
+
+    <app-pantalla [valorMostrado]="displayActual"></app-pantalla>
+
+    <div class="teclado">
+        <app-boton etiqueta="1" (clickeado)="presionarNumero($event)"></app-boton>
+        <app-boton etiqueta="2" (clickeado)="presionarNumero($event)"></app-boton>
+        <app-boton etiqueta="3" (clickeado)="presionarNumero($event)"></app-boton>
+        <app-boton etiqueta="+" (clickeado)="presionarOperacion($event)"></app-boton>
+
+        <app-boton etiqueta="4" (clickeado)="presionarNumero($event)"></app-boton>
+        <app-boton etiqueta="5" (clickeado)="presionarNumero($event)"></app-boton>
+        <app-boton etiqueta="6" (clickeado)="presionarNumero($event)"></app-boton>
+        <app-boton etiqueta="-" (clickeado)="presionarOperacion($event)"></app-boton>
+
+        <app-boton etiqueta="7" (clickeado)="presionarNumero($event)"></app-boton>
+        <app-boton etiqueta="8" (clickeado)="presionarNumero($event)"></app-boton>
+        <app-boton etiqueta="9" (clickeado)="presionarNumero($event)"></app-boton>
+        <app-boton etiqueta="*" (clickeado)="presionarOperacion($event)"></app-boton>
+
+        <app-boton etiqueta="C" (clickeado)="limpiar()"></app-boton>
+        <app-boton etiqueta="0" (clickeado)="presionarNumero($event)"></app-boton>
+        <app-boton etiqueta="=" (clickeado)="calcular()"></app-boton>
+        <app-boton etiqueta="/" (clickeado)="presionarOperacion($event)"></app-boton>
+    </div>
+</div>
